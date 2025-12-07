@@ -1,0 +1,123 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background: #3e2fc6;
+}
+
+.split-container {
+  min-height: 100vh;
+  width: 100vw;
+  display: flex;
+}
+
+.left-bg {
+  flex: 1.4;
+  background: #20202a;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.large-bg-img {
+  width: 80%;
+  height: 100vh;
+  object-fit: cover;
+  object-position: left center;
+  border-radius: 0;
+}
+
+.right-bg {
+  flex: 1;
+  background: linear-gradient(135deg, #1976d2 70%, #56b5fa 100%);
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+
+
+.plain-center {
+  width: 100%;
+  max-width: 430px;
+  padding: 0 24px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.register-heading {
+  text-align: center;
+  color: #232f3e;
+  margin-bottom: 28px;
+  font-size: 2.4rem;
+  letter-spacing: 1px;
+}
+
+.register-form {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+input, .bars, select {
+  width: 100%;
+  margin-bottom: 16px;
+  padding: 15px 14px;
+  font-size: 1.11rem;
+  border: 1.5px solid #2485ff;
+  border-radius: 8px;
+  background: #f2f7fa;         /* <- input field background like your desired style */
+  outline: none;
+  transition: border-color 0.2s, background 0.18s;
+}
+
+input:focus, .bars:focus, select:focus {
+  border-color: #005eb8;
+  background: #e9f3ff;
+}
+
+.register-btn {
+  width: 100%;
+  padding: 14px;
+  background: #2485ff;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-weight: 700;
+  font-size: 1.16rem;
+  margin-top: 12px;
+  cursor: pointer;
+  transition: background 0.2s;
+  letter-spacing: 0.5px;
+}
+
+.register-btn:hover {
+  background: #005eb8;
+}
+
+.blue-link {
+  color: #2485ff;
+  cursor: pointer;
+  margin-left: 4px;
+  text-decoration: underline;
+  font-weight: 500;
+}
+
+@media (max-width: 900px) {
+  .split-container {
+    flex-direction: column;
+  }
+  .left-bg, .right-bg {
+    flex: none;
+    width: 100vw;
+    min-height: 230px;
+    max-height: 230px;
+  }
+  .large-bg-img {
+    height: 230px;
+  }
+}

@@ -1,0 +1,73 @@
+/* ===== Doctor Dashboard ===== */
+.dashboard-container {
+  background: #f7fafc;
+  border-radius: 20px;
+  box-shadow: 0 8px 32px rgba(44, 101, 241, 0.08);
+  padding: 40px 24px;
+  margin: 40px auto;
+  max-width: 1200px;
+  font-family: "Segoe UI", "Roboto", Arial, sans-serif;
+}
+
+/* ===== Header ===== */
+.dashboard-header {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  margin-bottom: 30px;
+  gap: 12px;
+}
+
+.dashboard-header h2 {
+  font-size: 2.2rem;
+  font-weight: 600;
+  color: #25305a;
+  margin: 0;
+}
+
+/* ===== Horizontal Layout for Widgets ===== */
+.dashboard-grid {
+  display: flex;
+  justify-content: space-between;
+  align-items: stretch;
+  gap: 20px;
+  flex-wrap: nowrap; /* keeps all 3 side-by-side */
+}
+
+/* ===== Each Widget ===== */
+.dashboard-widget {
+  flex: 1;
+  background-color: #fff;
+  border-radius: 14px;
+  box-shadow: 0 2px 8px rgba(156, 169, 194, 0.17);
+  padding: 20px;
+  transition: all 0.25s ease-in-out;
+  overflow-y: auto;
+  height: 600px; /* consistent height for equal boxes */
+}
+
+.dashboard-widget:hover {
+  box-shadow: 0 6px 20px rgba(42, 125, 251, 0.15);
+  transform: translateY(-3px);
+}
+
+/* ===== Widget Titles ===== */
+.dashboard-widget h3 {
+  font-size: 1.3rem;
+  color: #2b3d8f;
+  margin-bottom: 14px;
+  border-bottom: 2px solid #edf2ff;
+  padding-bottom: 6px;
+  text-align: center;
+}
+
+/* ===== Responsive Design ===== */
+@media (max-width: 1000px) {
+  .dashboard-grid {
+    flex-wrap: wrap;
+  }
+  .dashboard-widget {
+    width: 100%;
+    height: auto;
+  }
+}

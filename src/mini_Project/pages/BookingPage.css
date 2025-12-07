@@ -1,0 +1,72 @@
+.booking-page {
+  max-width: 500px;
+  margin: 40px auto;
+  padding: 30px;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.1);
+  font-family: 'Poppins', sans-serif;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.booking-page h2 {
+  text-align: center;
+  color: #1a1a1a;
+}
+
+.booking-page label {
+  font-weight: 600;
+  margin-top: 10px;
+}
+
+.booking-page input,
+.booking-page select {
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 1rem;
+}
+
+.booking-page button {
+  padding: 12px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+  margin-top: 15px;
+}
+
+.proceed-btn {
+  background-color: #007bff;
+  color: white;
+}
+
+.proceed-btn:hover {
+  background-color: #0056b3;
+}
+
+.confirm-btn {
+  background-color: #28a745;
+  color: white;
+  margin-bottom: 10px;
+}
+
+.confirm-btn:hover {
+  background-color: #1e7e34;
+}
+
+.back-btn {
+  background-color: #6c757d;
+  color: white;
+}
+
+.back-btn:hover {
+  background-color: #5a6268;
+}
+
+.confirmation-details p {
+  font-size: 1rem;
+  margin: 5px 0;
+}
